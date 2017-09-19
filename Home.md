@@ -12,6 +12,7 @@
 * export to pdf
 * share project as ZIP
 * mockappcore library to use layouts in your own android apps
+* a lot of built-in layouts you can reuse
  
 # Create your first layout
 # Reuse a layout
