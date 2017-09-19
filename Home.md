@@ -15,4 +15,4 @@
  
 # Create your first layout
 # Reuse a layout
-# Add MockApp library to your project
+# Add [MockAppCore](https://github.com/alzhuravlev/MockAppDemo) library to your project
