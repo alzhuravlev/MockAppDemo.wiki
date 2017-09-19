@@ -9,8 +9,8 @@
 * copy/paste in editor
 * all [material themes](https://material.io/guidelines/style/color.html#color-color-palette)
 * all [material icons](https://material.io/icons/) are available for you
-* export to pdf
-* share project as ZIP
+* export layout's spec to pdf
+* export/share project as ZIP
 * import project as ZIP
 * mockappcore library to use layouts in your own android apps
 * a lot of built-in layouts you can reuse
