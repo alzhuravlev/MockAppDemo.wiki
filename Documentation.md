@@ -15,5 +15,6 @@
 * a lot of built-in layouts you can reuse
  
 # Create your first layout
+# Layout's editor in-depth
 # Reuse a layout
 # Add [MockAppCore](https://github.com/alzhuravlev/MockAppDemo) library to your project
