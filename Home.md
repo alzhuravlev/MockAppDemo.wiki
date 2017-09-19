@@ -1,9 +1,17 @@
 # General
-- design/prototype UI and share result 
-- design/prototype UI and inflate that layouts in your own android app
+* design/prototype UI and share result 
+* design/prototype UI and inflate that layouts in your own android app
+
 # Features
-* editor's features
-** undo
+* orginized in projects
+* able to reuse common layouts
+* undo in editor
+* copy/paste in editor
+* all material themes
+* all material icons are available for you
+* export to pdf
+* share project as ZIP
+* mockappcore library to use layouts in your own android apps
  
 # Create your first layout
 # Reuse a layout
