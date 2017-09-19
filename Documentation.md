@@ -11,6 +11,7 @@
 * all [material icons](https://material.io/icons/) are available for you
 * export to pdf
 * share project as ZIP
+* import project as ZIP
 * mockappcore library to use layouts in your own android apps
 * a lot of built-in layouts you can reuse
  
