@@ -20,6 +20,7 @@
 # Layout's editor in-depth
 * breadcrump
 * disconnect
+* open linked layout and edit it
 * open&edit external layout
 * themes
 * views details (Toolbar, ViewAnimator and etc.)
