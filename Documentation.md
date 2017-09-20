@@ -25,6 +25,8 @@
 * views details (Toolbar, ViewAnimator and etc.)
 
 # Reuse a layout
+* link layout or copy layout
+* disconnect layout
 
 # Add [MockAppCore](https://github.com/alzhuravlev/MockAppDemo) library to your project
 * add to android studio
