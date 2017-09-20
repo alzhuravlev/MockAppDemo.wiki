@@ -12,7 +12,7 @@
 * export layout's spec to pdf
 * export/share project as ZIP
 * import project as ZIP
-* mockappcore library to use layouts in your own android apps
+* use mockappcore library to inflate layouts in your own android apps
 * a lot of built-in layouts you can reuse
  
 # Create your first layout
