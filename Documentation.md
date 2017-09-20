@@ -23,15 +23,11 @@
 * breadcrump
 * copy/pasting
 * undo
+* themes
 * adding a layout
 * disconnect layout
 * open & edit external layout
-* themes
 * view's reference 
-
-# Reuse a layout
-* link layout or copy layout
-* disconnect layout
 
 # Add [MockAppCore](https://github.com/alzhuravlev/MockAppDemo) library to your project
 * add to android studio
