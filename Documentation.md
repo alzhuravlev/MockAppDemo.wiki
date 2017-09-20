@@ -30,5 +30,9 @@
 
 # Add [MockAppCore](https://github.com/alzhuravlev/MockAppDemo) library to your project
 * add to android studio
-* workflow description (edit, export ZIP, download ZIP, import ZIP, inflate, data binding)
+* prepare to inflate (edit layout, export ZIP, download ZIP)
+* import ZIP (reimport)
+* inflate layout into your container
+* data binding using ids
+* data binding using custom tag
 * sample code
