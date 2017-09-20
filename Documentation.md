@@ -27,6 +27,7 @@
 * adding a layout
 * disconnect layout
 * open & edit external layout
+* building a layout spec
 * view's reference 
 
 # Add [MockAppCore](https://github.com/alzhuravlev/MockAppDemo) library to your project
