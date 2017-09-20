@@ -16,6 +16,17 @@
 * a lot of built-in layouts you can reuse
  
 # Create your first layout
+
 # Layout's editor in-depth
+* breadcrump
+* disconnect
+* open&edit external layout
+* themes
+* views details (Toolbar, ViewAnimator and etc.)
+
 # Reuse a layout
+
 # Add [MockAppCore](https://github.com/alzhuravlev/MockAppDemo) library to your project
+* add to android studio
+* workflow description (edit, export ZIP, download ZIP, import ZIP, inflate, data binding)
+* sample code
