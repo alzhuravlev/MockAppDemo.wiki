@@ -18,11 +18,16 @@
 # Create your first layout
 
 # Layout's editor in-depth
+* adding a view
+* view's props
 * breadcrump
-* disconnect
+* copy/pasting
+* undo
+* adding a layout
+* disconnect layout
 * open & edit external layout
 * themes
-* views details (Toolbar, ViewAnimator and etc.)
+* view's reference 
 
 # Reuse a layout
 * link layout or copy layout
