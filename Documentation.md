@@ -21,6 +21,7 @@
 * adding a view
 * view's props
 * breadcrump
+* double click to select parent
 * copy/pasting
 * undo
 * themes
