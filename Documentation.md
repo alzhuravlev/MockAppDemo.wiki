@@ -4,6 +4,7 @@
 
 # Features
 * orginized in projects
+* local and internal projects
 * able to reuse common layouts
 * undo in editor
 * copy/paste in editor
